@@ -1,0 +1,55 @@
+# ========================================
+# UNISCAN APP - TERMINAL COMMANDS
+# ========================================
+
+# Bước 1: Di chuyển vào thư mục dự án
+cd d:\Work-space\Flutter\UniScan\uniscan_app
+
+# Bước 2: Cài đặt dependencies
+flutter pub get
+
+# Bước 3: Kiểm tra thiết bị
+flutter devices
+
+# Bước 4: Chạy app (Debug mode)
+flutter run
+
+# ========================================
+# HOẶC BUILD APK
+# ========================================
+
+# Build APK Release
+flutter build apk --release
+
+# Build APK split theo ABI (nhỏ hơn)
+flutter build apk --split-per-abi
+
+# ========================================
+# CÁC LỆNH HỮU ÍCH KHÁC
+# ========================================
+
+# Kiểm tra lỗi
+flutter analyze
+
+# Format code
+flutter format .
+
+# Clean project
+flutter clean
+
+# Upgrade dependencies
+flutter pub upgrade
+
+# ========================================
+# XỬ LÝ LỖI
+# ========================================
+
+# Nếu gặp lỗi Gradle:
+cd android
+gradlew clean
+cd ..
+flutter clean
+flutter pub get
+
+# Nếu gặp lỗi dependencies:
+flutter pub upgrade --major-versions
